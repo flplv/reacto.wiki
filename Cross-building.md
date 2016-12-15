@@ -1,11 +1,3 @@
-Welcome to the reacto wiki!
----
-category: Build
-path: '/build/:id'
-title: 'Cross Compiling'
-section: 'docs'
----
-
 # Cross building
 
 There are many ways to cross build the react.o, you can build it into a library,

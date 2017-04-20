@@ -1,6 +1,6 @@
 # react.o
 
-It is a framework for the reactive firmware.
+It is a framework for the reactive firmware - it solves concurrency by eliminating it.
 
 Every firmware has two requirements: it is reactive when user has to input, when there's connectivity or any randomly generated events; and it is real time, when acquiring, processing and actuating in the environment.
 

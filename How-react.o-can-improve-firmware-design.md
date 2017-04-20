@@ -20,4 +20,4 @@ Since the code is modularized, it gets easier to test. You can also run react.o 
 
 ### 4. Legibility gets a penalty
 
-Since you will have a possible linear code broken into callbacks it may get harder to read it, compared to a single linear function with all in it.
+Since you will have a possible linear code broken into callbacks it may get harder to read it, compared to a single linear function with all in it. Also, the framework will impose its own syntax that is different from a RTOS or other frameworks, and the reactive paradigm itself is verbose when done in C.  
